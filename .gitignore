@@ -1,0 +1,14 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.egg-info/
+dist/
+build/
+.venv/
+
+# CAD exports and scratch output
+src/export/
+output/
+*.f3d.bak
+*.f3d.lock
