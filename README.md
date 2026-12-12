@@ -24,6 +24,7 @@ build of that design.
 | Resource | Description |
 |----------|-------------|
 | [Fusion 360 handoff](src/fusion360/README.md) | Scale rules, shop notes, and the step-by-step Fusion 360 workflow |
+| [Tarot TL68B53 motor mount](src/mechanical/TL68B53.md) | 20 mm arm mount candidate, sourcing and fit checks for the BrotherHobby 3515 |
 | [Full-size Quiver docs](https://arrowair.com/docs/quiver) | Platform overview, capabilities, and roadmap for the original design |
 | [Original repository](https://github.com/Arrow-air/project-quiver) | Full-size CAD, PCB, and manufacturing sources |
 
