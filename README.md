@@ -26,6 +26,7 @@ build of that design.
 | [Fusion 360 handoff](src/fusion360/README.md) | Scale rules, shop notes, and the step-by-step Fusion 360 workflow |
 | [Tarot TL68B53 motor mount](src/mechanical/TL68B53.md) | 20 mm arm mount candidate, sourcing and fit checks for the BrotherHobby 3515 |
 | [Printable 20 mm motor and frame mounts](src/printing/printables-250109/) | Anton’s STL files and model PDF for fit evaluation (CC BY 4.0) |
+| [Flight-test manual, Revision 1.4](src/flight-test/rev-1.4/) | Engineering review of flight logs 18–24 with evidence CSVs and the independent raw-log audit scripts |
 | [Full-size Quiver docs](https://arrowair.com/docs/quiver) | Platform overview, capabilities, and roadmap for the original design |
 | [Original repository](https://github.com/Arrow-air/project-quiver) | Full-size CAD, PCB, and manufacturing sources |
 
@@ -38,7 +39,8 @@ arrow-air-quiver-subscale/
 │   ├── manufacturing/       # CNC G-code for the Genmitsu 4040 Pro Max
 │   ├── mechanical/          # STEP CAD: plates, enclosures, battery walls
 │   ├── fusion360/           # Fusion 360 scaling scripts + source STEPs
-│   └── params/              # QGroundControl exports, history and archive
+│   ├── params/              # QGroundControl exports, history and archive
+│   └── flight-test/         # Flight-test manual, evidence CSVs and audit scripts
 ```
 
 ### CAD

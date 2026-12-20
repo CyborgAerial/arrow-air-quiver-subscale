@@ -1,0 +1,891 @@
+
+########## dfdec.py (exit 0) ##########
+18 28358775 badspans 0 0 tail 0 records 583578 types 75 errs []
+19 54365257 badspans 0 0 tail 0 records 1537024 types 71 errs []
+20 90996017 badspans 0 0 tail 0 records 2546559 types 76 errs []
+21 85265408 badspans 1 16 tail 0 records 2386897 types 76 errs []
+22 92952165 badspans 0 0 tail 0 records 2601055 types 76 errs []
+23 10701312 badspans 1 38 tail 0 records 219072 types 74 errs []
+24 31926347 badspans 0 0 tail 0 records 653688 types 75 errs []
+
+########## inventory.py (exit 0) ##########
+
+===== LOG 18 size 28358775 bad [] =====
+TimeUS span 232.69 - 390.39 s
+  ATT:1577  RATE:63079  CTUN:1577  BAT:1577  VIBE:4731  FTNS:1577  FCNS:1577  PIDR:63079  PIDA:63079  PSCN:299  PSCE:299  PSCD:557  RCOU:1577  MOTB:1577  XKF1:11826  XKF3:11826  XKF4:11826  GPS:788  GPA:788  MAG:3152  DSF:157  POWR:1577  ARM:3  EV:17  MODE:5  MSG:151  PARM:1112
+  MSG 232.80 ArduCopter V4.6.3 (92b0cd78)
+  MSG 232.80 ChibiOS: 88b84600
+  MSG 232.80 CubeOrange <board UID redacted>
+  MSG 232.80 Param space used: 1119/5376
+  MSG 232.80 RC Protocol: SBUS
+  MSG 232.80 RCOut: PWM:1-14
+  MSG 232.80 New mission
+  MSG 232.80 New rally
+  MSG 232.80 New fence
+  MSG 232.80 Frame: QUAD/X
+  MSG 232.80 GPS 1: specified as DroneCAN1-125
+  MSG 239.13 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 239.13 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MSG 239.14 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 338.44 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 338.53 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 338.83 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MODE 232.69 mode=0 rsn=1
+  MODE 232.80 mode=0 rsn=1
+  MODE 321.07 mode=16 rsn=1
+  MODE 327.59 mode=16 rsn=1
+  MODE 376.76 mode=0 rsn=1
+  ARM 315.99 state=0
+  ARM 327.59 state=1
+  ARM 375.39 state=0
+  EV [(234.69, 57), (236.01, 15), (236.18, 28), (239.13, 62), (315.02, 17), (315.82, 18), (315.99, 11), (315.99, 56), (327.59, 10), (329.59, 57), (329.61, 15), (332.52, 28), (338.83, 62), (374.79, 17), (375.39, 11), (375.39, 18), (375.39, 56)]
+  PARM count 1112 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.35
+    INS_HNTCH_OPTS = 0
+    INS_HNTCH_FREQ = 40
+    INS_HNTCH_BW = 20
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 3
+    INS_HNTCH_FM_RAT = 1
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 0
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.5
+    PSC_ACCZ_I = 1
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.18
+    ATC_RAT_YAW_I = 0.015
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 3300
+    BATT_LOW_MAH = 0
+    BATT_CRT_MAH = 0
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.2638
+    BATT_ARM_VOLT = 0
+    BATT_LOW_VOLT = 10.5
+    BATT_CRT_VOLT = 0
+    BATT_FS_LOW_ACT = 0
+    BATT_FS_CRT_ACT = 0
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.163081 -> 0.139821@375.4
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('MOT_THST_HOVER', [0.16308, 0.16308, 0.13982]), ('STAT_FLTTIME', [1181.0, 1189.0, 1220.0, 1251.0, 1260.0, 1274.0, 1302.0]), ('STAT_RUNTIME', [103809.0, 103839.0, 103870.0, 103901.0, 103910.0, 103941.0, 103970.0, 104000.0, 104031.0, 104062.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 0 max 0 n increments 0 sum pos diffs 0
+
+===== LOG 19 size 54365257 bad [] =====
+TimeUS span 174.91 - 269.11 s
+  ATT:930  RATE:37354  CTUN:934  BAT:937  VIBE:2787  GYR:1218813  FTNS:933  FCNS:931  PIDR:37350  PIDA:37333  RCOU:929  MOTB:930  XKF1:6985  XKF3:6983  XKF4:6986  GPS:461  GPA:461  MAG:1874  DSF:93  POWR:937  ARM:1  EV:8  MODE:2  MSG:104  PARM:1107
+  MSG 175.02 ArduCopter V4.6.3 (92b0cd78)
+  MSG 175.02 ChibiOS: 88b84600
+  MSG 175.02 CubeOrange <board UID redacted>
+  MSG 175.02 Param space used: 1125/5376
+  MSG 175.02 RC Protocol: SBUS
+  MSG 175.02 RCOut: PWM:1-14
+  MSG 175.02 New mission
+  MSG 175.02 New rally
+  MSG 175.02 New fence
+  MSG 175.02 Frame: QUAD/X
+  MSG 175.02 GPS 1: specified as DroneCAN1-125
+  MSG 180.85 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MSG 180.85 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 180.86 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MODE 174.91 mode=0 rsn=1
+  MODE 175.02 mode=0 rsn=1
+  ARM 254.21 state=0
+  EV [(176.91, 57), (177.97, 15), (178.14, 28), (180.85, 62), (253.74, 17), (254.21, 11), (254.21, 18), (254.21, 56)]
+  PARM count 1107 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.35
+    INS_HNTCH_OPTS = 0
+    INS_HNTCH_FREQ = 40
+    INS_HNTCH_BW = 20
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 3
+    INS_HNTCH_FM_RAT = 1
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 10
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.5
+    PSC_ACCZ_I = 1
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.18
+    ATC_RAT_YAW_I = 0.015
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 3300
+    BATT_LOW_MAH = 0
+    BATT_CRT_MAH = 0
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.2638
+    BATT_ARM_VOLT = 0
+    BATT_LOW_VOLT = 10.5
+    BATT_CRT_VOLT = 0
+    BATT_FS_LOW_ACT = 0
+    BATT_FS_CRT_ACT = 0
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.139821
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('STAT_FLTTIME', [1302.0, 1308.0, 1339.0, 1370.0, 1378.0]), ('STAT_RUNTIME', [105450.0, 105480.0, 105511.0, 105542.0, 105550.0, 105580.0, 105611.0, 105642.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 13431 max 13431 n increments 6 sum pos diffs 13431
+
+===== LOG 20 size 90996017 bad [] =====
+TimeUS span 452.63 - 605.33 s
+  ATT:1507  RATE:60558  CTUN:1514  BAT:1521  VIBE:4515  GYR:1976247  FTNS:1513  FCNS:1512  PIDR:60545  PIDA:60509  PSCN:403  PSCE:403  PSCD:667  RCOU:1507  MOTB:1507  XKF1:11312  XKF3:11309  XKF4:11322  GPS:761  GPA:761  MAG:3042  DSF:152  POWR:1521  ARM:3  EV:16  MODE:4  MSG:169  PARM:1114
+  MSG 452.75 ArduCopter V4.6.3 (92b0cd78)
+  MSG 452.75 ChibiOS: 88b84600
+  MSG 452.75 CubeOrange <board UID redacted>
+  MSG 452.75 Param space used: 1125/5376
+  MSG 452.75 RC Protocol: SBUS
+  MSG 452.75 RCOut: PWM:1-14
+  MSG 452.75 New mission
+  MSG 452.75 New rally
+  MSG 452.75 New fence
+  MSG 452.75 Frame: QUAD/X
+  MSG 452.75 GPS 1: specified as DroneCAN1-125
+  MSG 458.78 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 458.87 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 458.87 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MSG 672.64 PreArm: Check mag field (xy diff:116>100)
+  MODE 452.63 mode=0 rsn=1
+  MODE 452.75 mode=0 rsn=1
+  MODE 537.14 mode=16 rsn=1
+  MODE 541.24 mode=16 rsn=1
+  ARM 532.93 state=0
+  ARM 541.24 state=1
+  ARM 590.33 state=0
+  EV [(454.63, 57), (455.75, 15), (455.91, 28), (458.87, 62), (532.93, 11), (532.93, 18), (532.93, 17), (532.94, 56), (541.24, 10), (543.24, 57), (543.86, 15), (546.58, 28), (589.79, 17), (590.34, 11), (590.34, 18), (590.34, 56)]
+  PARM count 1114 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.35
+    INS_HNTCH_OPTS = 0
+    INS_HNTCH_FREQ = 40
+    INS_HNTCH_BW = 20
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 3
+    INS_HNTCH_FM_RAT = 1
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 10
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.5
+    PSC_ACCZ_I = 1
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.18
+    ATC_RAT_YAW_I = 0.015
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 3300
+    BATT_LOW_MAH = 0
+    BATT_CRT_MAH = 0
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.2638
+    BATT_ARM_VOLT = 0
+    BATT_LOW_VOLT = 10.5
+    BATT_CRT_VOLT = 0
+    BATT_FS_LOW_ACT = 0
+    BATT_FS_CRT_ACT = 0
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.139821 -> 0.140394@590.3
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('MOT_THST_HOVER', [0.13982, 0.13982, 0.14039]), ('STAT_FLTTIME', [1378.0, 1385.0, 1415.0, 1446.0, 1455.0, 1472.0, 1498.0]), ('STAT_RUNTIME', [108924.0, 108954.0, 108984.0, 109015.0, 109023.0, 109054.0, 109081.0, 109111.0, 109142.0, 109173.0, 109204.0, 109235.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 20125 max 20125 n increments 13 sum pos diffs 20125
+
+===== LOG 21 size 85265408 bad [(85265392, 85265408)] =====
+TimeUS span 155.61 - 298.41 s
+  ATT:1414  RATE:56827  CTUN:1419  BAT:1421  VIBE:4241  GYR:1853651  FTNS:1419  FCNS:1418  PIDR:56821  PIDA:56780  PSCN:257  PSCE:257  PSCD:602  RCOU:1414  MOTB:1414  XKF1:10620  XKF3:10614  XKF4:10629  GPS:715  GPA:715  MAG:2842  DSF:142  POWR:1421  ARM:3  EV:16  MODE:5  MSG:128  PARM:1111
+  MSG 155.72 ArduCopter V4.6.3 (92b0cd78)
+  MSG 155.72 ChibiOS: 88b84600
+  MSG 155.72 CubeOrange <board UID redacted>
+  MSG 155.72 Param space used: 1197/5376
+  MSG 155.72 RC Protocol: SBUS
+  MSG 155.72 RCOut: PWM:1-14
+  MSG 155.72 New mission
+  MSG 155.72 New rally
+  MSG 155.72 New fence
+  MSG 155.72 Frame: QUAD/X
+  MSG 155.72 GPS 1: specified as DroneCAN1-125
+  MSG 199.15 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 199.16 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 199.25 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MSG 266.15 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 325.61 PreArm: Check mag field (xy diff:113>100)
+  MSG 344.61 PreArm: Check mag field (xy diff:103>100)
+  MODE 155.61 mode=0 rsn=1
+  MODE 155.72 mode=0 rsn=1
+  MODE 223.13 mode=16 rsn=1
+  MODE 227.11 mode=16 rsn=1
+  MODE 284.80 mode=0 rsn=1
+  ARM 221.61 state=0
+  ARM 227.11 state=1
+  ARM 283.51 state=0
+  EV [(157.61, 57), (158.53, 15), (158.69, 28), (199.25, 62), (221.5, 17), (221.61, 11), (221.61, 18), (221.61, 56), (227.11, 10), (229.11, 57), (230.01, 15), (232.99, 28), (282.86, 17), (283.51, 11), (283.51, 18), (283.51, 56)]
+  PARM count 1111 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.14
+    INS_HNTCH_OPTS = 1
+    INS_HNTCH_FREQ = 80
+    INS_HNTCH_BW = 40
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 3
+    INS_HNTCH_FM_RAT = 0.7
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 10
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.5
+    PSC_ACCZ_I = 1
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.18
+    ATC_RAT_YAW_I = 0.015
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 9000
+    BATT_LOW_MAH = 1800
+    BATT_CRT_MAH = 900
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.0293
+    BATT_ARM_VOLT = 19
+    BATT_LOW_VOLT = 20
+    BATT_CRT_VOLT = 19
+    BATT_FS_LOW_ACT = 2
+    BATT_FS_CRT_ACT = 1
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.140394 -> 0.145578@283.5
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('MOT_THST_HOVER', [0.14039, 0.14039, 0.14558]), ('STAT_FLTTIME', [1498.0, 1522.0, 1553.0, 1560.0, 1578.0, 1609.0, 1610.0]), ('STAT_RUNTIME', [113090.0, 113120.0, 113151.0, 113158.0, 113188.0, 113219.0, 113220.0, 113250.0, 113281.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 13540 max 13540 n increments 11 sum pos diffs 13540
+
+===== LOG 22 size 92952165 bad [] =====
+TimeUS span 292.63 - 448.43 s
+  ATT:1545  RATE:61894  CTUN:1549  BAT:1549  VIBE:4635  GYR:2018018  FTNS:1548  FCNS:1548  PIDR:61886  PIDA:61834  PSCN:224  PSCE:224  PSCD:674  RCOU:1545  MOTB:1545  XKF1:11587  XKF3:11580  XKF4:11599  GPS:777  GPA:777  MAG:3097  DSF:153  POWR:1549  ARM:3  EV:16  MODE:5  MSG:125  PARM:1111
+  MSG 292.74 ArduCopter V4.6.3 (92b0cd78)
+  MSG 292.74 ChibiOS: 88b84600
+  MSG 292.74 CubeOrange <board UID redacted>
+  MSG 292.74 Param space used: 1213/5376
+  MSG 292.74 RC Protocol: SBUS
+  MSG 292.74 RCOut: PWM:1-14
+  MSG 292.74 New mission
+  MSG 292.75 New rally
+  MSG 292.75 New fence
+  MSG 292.75 Frame: QUAD/X
+  MSG 292.75 GPS 1: specified as DroneCAN1-125
+  MSG 300.68 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 315.27 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 317.88 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MSG 473.64 PreArm: Check mag field (xy diff:115>100)
+  MODE 292.63 mode=0 rsn=1
+  MODE 292.75 mode=0 rsn=1
+  MODE 366.72 mode=16 rsn=1
+  MODE 371.03 mode=16 rsn=1
+  MODE 434.49 mode=0 rsn=1
+  ARM 362.73 state=0
+  ARM 371.03 state=1
+  ARM 433.53 state=0
+  EV [(294.63, 57), (295.59, 15), (295.75, 28), (317.88, 62), (362.73, 11), (362.73, 18), (362.73, 17), (362.73, 56), (371.03, 10), (373.03, 57), (373.93, 15), (375.27, 28), (432.62, 17), (433.42, 18), (433.53, 11), (433.53, 56)]
+  PARM count 1111 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.14
+    INS_HNTCH_OPTS = 9
+    INS_HNTCH_FREQ = 80
+    INS_HNTCH_BW = 40
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 7
+    INS_HNTCH_FM_RAT = 0.7
+    INS_GYRO_FILTER = 30
+    ATC_RAT_RLL_FLTD = 30
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 10
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.5
+    PSC_ACCZ_I = 1
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.23
+    ATC_RAT_YAW_I = 0.023
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 9000
+    BATT_LOW_MAH = 1800
+    BATT_CRT_MAH = 900
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.0293
+    BATT_ARM_VOLT = 19
+    BATT_LOW_VOLT = 20
+    BATT_CRT_VOLT = 19
+    BATT_FS_LOW_ACT = 2
+    BATT_FS_CRT_ACT = 1
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.145578 -> 0.143698@433.5
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('MOT_THST_HOVER', [0.14558, 0.14558, 0.1437]), ('STAT_FLTTIME', [1610.0, 1622.0, 1653.0, 1676.0, 1694.0, 1725.0, 1734.0]), ('STAT_RUNTIME', [115132.0, 115162.0, 115193.0, 115216.0, 115247.0, 115278.0, 115287.0, 115317.0, 115348.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 19436 max 19436 n increments 12 sum pos diffs 19436
+
+===== LOG 23 size 10701312 bad [(10701274, 10701312)] =====
+TimeUS span 190.52 - 244.82 s
+  ATT:544  RATE:21758  CTUN:544  BAT:543  VIBE:1632  FTNS:544  FCNS:544  PIDR:21758  PIDA:21758  PSCN:327  PSCE:327  PSCD:404  RCOU:544  MOTB:544  XKF1:4080  XKF3:4080  XKF4:4080  GPS:272  GPA:272  MAG:1086  DSF:54  POWR:543  ARM:1  EV:8  MODE:3  MSG:85  PARM:1103
+  MSG 190.63 ArduCopter V4.6.3 (92b0cd78)
+  MSG 190.63 ChibiOS: 88b84600
+  MSG 190.63 CubeOrange <board UID redacted>
+  MSG 190.63 Param space used: 1229/5376
+  MSG 190.63 RC Protocol: SBUS
+  MSG 190.63 RCOut: PWM:1-14
+  MSG 190.63 New mission
+  MSG 190.63 New rally
+  MSG 190.63 New fence
+  MSG 190.63 Frame: QUAD/X
+  MSG 190.63 GPS 1: specified as DroneCAN1-125
+  MSG 213.06 EKF3 IMU2 MAG0 in-flight yaw alignment complete
+  MSG 215.25 EKF3 IMU0 MAG0 in-flight yaw alignment complete
+  MSG 217.76 EKF3 IMU1 MAG0 in-flight yaw alignment complete
+  MODE 190.52 mode=16 rsn=1
+  MODE 190.63 mode=16 rsn=1
+  MODE 230.90 mode=0 rsn=1
+  ARM 229.92 state=0
+  EV [(192.52, 57), (193.81, 15), (196.52, 28), (217.76, 62), (229.43, 17), (229.92, 11), (229.92, 18), (229.92, 56)]
+  PARM count 1103 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.14
+    INS_HNTCH_OPTS = 9
+    INS_HNTCH_FREQ = 75
+    INS_HNTCH_BW = 40
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 7
+    INS_HNTCH_FM_RAT = 0.7
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 0
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.25
+    PSC_ACCZ_I = 0.5
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.23
+    ATC_RAT_YAW_I = 0.023
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 9000
+    BATT_LOW_MAH = 1800
+    BATT_CRT_MAH = 900
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.0293
+    BATT_ARM_VOLT = 19
+    BATT_LOW_VOLT = 20
+    BATT_CRT_VOLT = 19
+    BATT_FS_LOW_ACT = 2
+    BATT_FS_CRT_ACT = 1
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.143698
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('STAT_FLTTIME', [1734.0, 1753.0, 1767.0]), ('STAT_RUNTIME', [116548.0, 116578.0, 116592.0, 116623.0, 116654.0, 116685.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 0 max 0 n increments 0 sum pos diffs 0
+
+===== LOG 24 size 31926347 bad [] =====
+TimeUS span 426.56 - 589.86 s
+  ATT:1634  RATE:65359  CTUN:1634  BAT:1633  VIBE:4902  FTNS:1634  FCNS:1634  PIDR:65359  PIDA:65359  PSCN:1004  PSCE:1004  PSCD:1180  RCOU:1634  MOTB:1634  XKF1:12255  XKF3:12255  XKF4:12255  GPS:817  GPA:817  MAG:3266  DSF:163  POWR:1633  ARM:3  EV:15  MODE:5  MSG:134  PARM:1112
+  MSG 426.67 ArduCopter V4.6.3 (92b0cd78)
+  MSG 426.67 ChibiOS: 88b84600
+  MSG 426.67 CubeOrange <board UID redacted>
+  MSG 426.67 Param space used: 1229/5376
+  MSG 426.67 RC Protocol: SBUS
+  MSG 426.67 RCOut: PWM:1-14
+  MSG 426.67 New mission
+  MSG 426.67 New rally
+  MSG 426.67 New fence
+  MSG 426.67 Frame: QUAD/X
+  MSG 426.67 GPS 1: specified as DroneCAN1-125
+  MODE 426.56 mode=0 rsn=1
+  MODE 426.67 mode=0 rsn=1
+  MODE 458.26 mode=16 rsn=1
+  MODE 464.06 mode=16 rsn=1
+  MODE 576.19 mode=0 rsn=1
+  ARM 455.66 state=0
+  ARM 464.06 state=1
+  ARM 574.96 state=0
+  EV [(428.57, 57), (429.88, 15), (430.04, 28), (455.41, 17), (455.66, 11), (455.66, 18), (455.66, 56), (464.06, 10), (466.06, 57), (467.08, 15), (469.13, 28), (574.8, 17), (574.96, 11), (574.96, 18), (574.96, 56)]
+  PARM count 1112 unique 1095
+    INS_HNTCH_ENABLE = 1
+    INS_HNTCH_MODE = 1
+    INS_HNTCH_REF = 0.14
+    INS_HNTCH_OPTS = 9
+    INS_HNTCH_FREQ = 75
+    INS_HNTCH_BW = 40
+    INS_HNTCH_ATT = 30
+    INS_HNTCH_HMNCS = 7
+    INS_HNTCH_FM_RAT = 0.7
+    INS_GYRO_FILTER = 20
+    ATC_RAT_RLL_FLTD = 20
+    ATC_RAT_PIT_FLTD = 20
+    ATC_RAT_RLL_FLTT = 20
+    ATC_RAT_YAW_FLTE = 2.5
+    INS_RAW_LOG_OPT = 0
+    INS_LOG_BAT_MASK = 0
+    PSC_ACCZ_P = 0.25
+    PSC_ACCZ_I = 0.5
+    PSC_ACCZ_D = 0
+    ATC_RAT_YAW_P = 0.23
+    ATC_RAT_YAW_I = 0.023
+    ATC_RAT_RLL_P = 0.1
+    ATC_RAT_RLL_I = 0.1
+    ATC_RAT_RLL_D = 0.004
+    ATC_RAT_PIT_P = 0.1
+    ATC_RAT_PIT_D = 0.004
+    BATT_CAPACITY = 9000
+    BATT_LOW_MAH = 1800
+    BATT_CRT_MAH = 900
+    BATT_AMP_PERVLT = 17
+    BATT_AMP_OFFSET = 0
+    BATT_VOLT_MULT = 12.0293
+    BATT_ARM_VOLT = 19
+    BATT_LOW_VOLT = 20
+    BATT_CRT_VOLT = 19
+    BATT_FS_LOW_ACT = 2
+    BATT_FS_CRT_ACT = 1
+    BATT_MONITOR = 4
+    MOT_THST_HOVER = 0.143698 -> 0.190741@575.0
+    MOT_SPIN_MIN = 0.15
+    MOT_SPIN_MAX = 0.95
+    MOT_SPIN_ARM = 0.1
+    MOT_PWM_MIN = 1000
+    MOT_PWM_MAX = 2000
+    MOT_THST_EXPO = 0.65
+    MOT_BAT_VOLT_MAX = 0
+    MOT_BAT_VOLT_MIN = 0
+    FRAME_CLASS = 1
+    FRAME_TYPE = 1
+    SERVO1_FUNCTION = 33
+    SERVO2_FUNCTION = 34
+    SERVO3_FUNCTION = 35
+    SERVO4_FUNCTION = 36
+    COMPASS_DISBLMSK = 32
+    COMPASS_USE = 1
+    COMPASS_USE2 = 0
+    COMPASS_USE3 = 1
+    AUTOTUNE_AGGR = 0.05
+    EK3_IMU_MASK = 7
+    LOG_BITMASK = 180223
+    MOT_PWM_TYPE = 0
+    SERVO_BLH_MASK = 0
+    SERVO_DSHOT_RATE = 0
+  changed in-log: [('MOT_THST_HOVER', [0.1437, 0.1437, 0.19074]), ('STAT_FLTTIME', [1767.0, 1769.0, 1792.0, 1809.0, 1840.0, 1870.0, 1897.0]), ('STAT_RUNTIME', [117333.0, 117363.0, 117386.0, 117417.0, 117448.0, 117478.0, 117505.0, 117536.0, 117567.0, 117598.0])]
+  DSF fields ['TimeUS', 'Dp', 'Blk', 'Bytes', 'FMn', 'FMx', 'FAv'] Dp first/last 0 0 max 0 n increments 0 sum pos diffs 0
+
+########## manual_tables.py (exit 0) ##########
+
+================ LOG 19 ================
+airborne (EV28->EV18): [(178.14, 254.21)] total 76.1 s
+csv motor windows: {'Stabilize': (183.01, 249.91, 657)}
+BAT n=937 span 175.01-269.11 gaps>0.25s: 1 | init/final 2s med 24.96/24.57 V | min sample 21.21 V @ 234.11s (A=20.52) | 1s rolling-mean min 22.58 | peak A 20.52 @ 234.11 | peak W 435.3 | CurrTot delta 152.2 mAh | trapz 152.2 mAh | EnrgTot delta 3.53 Wh
+   airborne: mean A 7.19, mean W 166.8, min V 21.21, mAh airborne 152.1
+   POWR Vcc 5.01-5.26 V; airborne 5.01-5.23
+
+================ LOG 20 ================
+airborne (EV28->EV18): [(455.91, 532.93), (546.58, 590.34)] total 120.8 s
+csv motor windows: {'Stabilize': (458.03, 530.94, 722), 'PosHold': (547.04, 587.94, 401)}
+BAT n=1521 span 452.73-605.33 gaps>0.25s: 2 | init/final 2s med 25.42/24.70 V | min sample 22.64 V @ 486.73s (A=12.89) | 1s rolling-mean min 23.14 | peak A 12.89 @ 486.73 | peak W 291.8 | CurrTot delta 232.8 mAh | trapz 232.8 mAh | EnrgTot delta 5.46 Wh
+   airborne: mean A 6.92, mean W 162.1, min V 22.64, mAh airborne 232.0
+   PosHold win (546.98769, 587.987683): mean A 7.03 mean W 163.6 n=406
+   POWR Vcc 5.02-5.26 V; airborne 5.02-5.23
+CTUN n=403 ThO mean 0.1381 med 0.1384 std 0.0051 domf 0.24 Hz; frac power 2.5-4Hz 0.118; Alt err: DAlt-Alt rms 0.059 m
+PIDA n=16181 Act std 43.59 domf 79.90 Hz (2.5-4Hz frac 0.017) | P rms 7.504 std 7.502 domf 2.78 | Tar std 18.32
+   PIDR D rms 0.0231  P rms 0.0063  flags&1 count 0/16201  (whole log flags&1 12827; airborne 420)
+   PIDP D rms 0.0104  P rms 0.0047  flags&1 count 0/16195  (whole log flags&1 12826; airborne 420)
+   PIDY D rms 0.0000  P rms 0.0322  flags&1 count 0/16187  (whole log flags&1 12825; airborne 420)
+   PIDA D rms 0.0000  P rms 7.5043  flags&1 count 0/16181  (whole log flags&1 9890; airborne 331)
+ATT n=401 angle err RMS R/P/Y 0.297/0.422/1.761 deg
+RATE n=16210 rate err RMS R/P/Y 4.46/3.00/11.24 deg/s
+FCNS I=0 n=402 med CF 40.0 HF 50.3 (cols ['TimeUS', 'I', 'CF', 'HF'])
+FTNS I=0 med NF 25.2 | 
+VIBE IMU0 PosHold med X/Y/Z 4.6/13.8/5.0 maxY 21.3 | airborne maxY 23.9 whole maxY 23.9 | Clip max 0
+VIBE IMU1 PosHold med X/Y/Z 4.6/14.0/5.6 maxY 22.0 | airborne maxY 24.6 whole maxY 24.6 | Clip max 0
+VIBE IMU2 PosHold med X/Y/Z 1.5/4.2/2.3 maxY 9.8 | airborne maxY 11.2 whole maxY 11.2 | Clip max 0
+GPS n=761 status set [3] sats 14-15 HDop 0.70-0.87 | air med HAcc 0.61 VAcc 0.84 SAcc 0.19 | longest interval 0.40s, gaps>0.3s 3
+MAG0 air min/med/max 402/420/444 mG, health min 1
+XKF4 PI values {1: 11322} cores [0, 1, 2]
+   XKF4 C0 air peak SV 0.51 SP 0.04 SH 0.08 SM 0.35 | FS set [0] TS set [48]
+   XKF4 C1 air peak SV 0.51 SP 0.04 SH 0.08 SM 0.34 | FS set [0] TS set [48]
+   XKF4 C2 air peak SV 0.52 SP 0.04 SH 0.07 SM 0.36 | FS set [0] TS set [48]
+   XKF3 C0 air P95 vel 0.206 posH 0.114 posD 0.40
+   XKF3 C1 air P95 vel 0.206 posH 0.112 posD 0.42
+   XKF3 C2 air P95 vel 0.198 posH 0.114 posD 0.40
+   XKF1 lanes [0, 1, 2] common n=2973 P95 spread R/P/Y 1.01/0.88/1.23 deg, horiz P95 0.037 m
+PSC paired n=165 span 553.0-587.9 err med/P95/max 5.16/10.29/12.04 cm ; PSCN gaps>0.5s 4; whole-log PSCN n=403 span 537.2-605.2
+   all PSC samples n=403 med/P95/max 0.00/8.57/12.04 cm
+
+================ LOG 21 ================
+airborne (EV28->EV18): [(158.69, 221.61), (232.99, 283.51)] total 113.4 s
+csv motor windows: {'PosHold': (243.51, 278.61, 341)}
+BAT n=1421 span 155.71-298.41 gaps>0.25s: 1 | init/final 2s med 24.38/23.85 V | min sample 20.25 V @ 203.41s (A=21.91) | 1s rolling-mean min 21.96 | peak A 21.91 @ 203.41 | peak W 443.6 | CurrTot delta 188.6 mAh | trapz 188.6 mAh | EnrgTot delta 4.25 Wh
+   airborne: mean A 5.97, mean W 134.4, min V 20.25, mAh airborne 188.2
+   PosHold win (243.458416, 278.658302): mean A 6.24 mean W 139.9 n=345
+   POWR Vcc 4.99-5.26 V; airborne 4.99-5.22
+CTUN n=342 ThO mean 0.1488 med 0.1489 std 0.0034 domf 0.11 Hz; frac power 2.5-4Hz 0.177; Alt err: DAlt-Alt rms 0.059 m
+PIDA n=13809 Act std 54.07 domf 76.42 Hz (2.5-4Hz frac 0.009) | P rms 7.079 std 7.079 domf 76.42 | Tar std 11.36
+   PIDR D rms 0.0083  P rms 0.0044  flags&1 count 0/13837  (whole log flags&1 12129; airborne 822)
+   PIDP D rms 0.0055  P rms 0.0054  flags&1 count 0/13828  (whole log flags&1 12126; airborne 822)
+   PIDY D rms 0.0000  P rms 0.0178  flags&1 count 0/13820  (whole log flags&1 12122; airborne 822)
+   PIDA D rms 0.0000  P rms 7.0792  flags&1 count 0/13809  (whole log flags&1 10119; airborne 367)
+ATT n=341 angle err RMS R/P/Y 0.439/0.470/0.983 deg
+RATE n=13843 rate err RMS R/P/Y 2.74/3.46/6.23 deg/s
+FCNS I=0 n=342 med CF 81.2 HF 162.5 (cols ['TimeUS', 'I', 'CF', 'HF'])
+FTNS I=0 med NF 82.5 | 
+VIBE IMU0 PosHold med X/Y/Z 7.0/18.9/6.7 maxY 26.7 | airborne maxY 29.8 whole maxY 29.8 | Clip max 0
+VIBE IMU1 PosHold med X/Y/Z 7.0/19.3/7.4 maxY 27.3 | airborne maxY 31.0 whole maxY 31.0 | Clip max 0
+VIBE IMU2 PosHold med X/Y/Z 2.2/7.3/3.4 maxY 12.1 | airborne maxY 12.2 whole maxY 12.2 | Clip max 0
+GPS n=715 status set [3] sats 13-14 HDop 0.77-0.85 | air med HAcc 0.69 VAcc 0.82 SAcc 0.19 | longest interval 0.22s, gaps>0.3s 0
+MAG0 air min/med/max 380/421/445 mG, health min 1
+XKF4 PI values {1: 10629} cores [0, 1, 2]
+   XKF4 C0 air peak SV 0.21 SP 0.05 SH 0.05 SM 0.39 | FS set [0] TS set [48]
+   XKF4 C1 air peak SV 0.19 SP 0.04 SH 0.06 SM 0.36 | FS set [0] TS set [48]
+   XKF4 C2 air peak SV 0.19 SP 0.05 SH 0.06 SM 0.40 | FS set [0] TS set [48]
+   XKF3 C0 air P95 vel 0.209 posH 0.121 posD 0.33
+   XKF3 C1 air P95 vel 0.200 posH 0.108 posD 0.35
+   XKF3 C2 air P95 vel 0.191 posH 0.136 posD 0.31
+   XKF1 lanes [0, 1, 2] common n=2804 P95 spread R/P/Y 1.03/1.27/1.52 deg, horiz P95 0.078 m
+PSC paired n=93 span 243.5-278.6 err med/P95/max 11.26/26.59/27.14 cm ; PSCN gaps>0.5s 3; whole-log PSCN n=257 span 223.2-284.7
+   all PSC samples n=257 med/P95/max 5.60/24.18/27.14 cm
+
+================ LOG 22 ================
+airborne (EV28->EV18): [(295.75, 362.73), (375.27, 433.42)] total 125.1 s
+csv motor windows: {}
+BAT n=1549 span 292.73-448.43 gaps>0.25s: 2 | init/final 2s med 24.04/23.39 V | min sample 20.96 V @ 302.03s (A=17.26) | 1s rolling-mean min 21.79 | peak A 17.26 @ 302.03 | peak W 361.8 | CurrTot delta 227.5 mAh | trapz 227.2 mAh | EnrgTot delta 5.04 Wh
+   airborne: mean A 6.54, mean W 144.8, min V 20.96, mAh airborne 226.7
+   PosHold win (377, 429): mean A 6.69 mean W 147.3 n=520
+   POWR Vcc 5.03-5.26 V; airborne 5.03-5.24
+CTUN n=519 ThO mean 0.1423 med 0.1427 std 0.0108 domf 3.10 Hz; frac power 2.5-4Hz 0.907; Alt err: DAlt-Alt rms 0.055 m
+PIDA n=20675 Act std 72.64 domf 3.10 Hz (2.5-4Hz frac 0.330) | P rms 20.801 std 20.801 domf 3.10 | Tar std 16.18
+   PIDR D rms 0.0575  P rms 0.0111  flags&1 count 0/20701  (whole log flags&1 12689; airborne 573)
+   PIDP D rms 0.0129  P rms 0.0052  flags&1 count 0/20699  (whole log flags&1 12686; airborne 573)
+   PIDY D rms 0.0000  P rms 0.0135  flags&1 count 0/20685  (whole log flags&1 12700; airborne 588)
+   PIDA D rms 0.0000  P rms 20.8008  flags&1 count 0/20675  (whole log flags&1 9623; airborne 431)
+ATT n=516 angle err RMS R/P/Y 0.486/0.397/0.735 deg
+RATE n=20705 rate err RMS R/P/Y 5.60/3.03/3.47 deg/s
+FCNS I=0 n=519 med CF 79.5 HF 158.9 (cols ['TimeUS', 'I', 'CF', 'HF'])
+FTNS I=0 med NF 80.7 | 
+VIBE IMU0 PosHold med X/Y/Z 6.1/22.4/6.6 maxY 29.0 | airborne maxY 29.0 whole maxY 29.0 | Clip max 0
+VIBE IMU1 PosHold med X/Y/Z 6.1/22.9/7.6 maxY 29.8 | airborne maxY 29.8 whole maxY 29.8 | Clip max 0
+VIBE IMU2 PosHold med X/Y/Z 2.3/11.5/3.8 maxY 17.5 | airborne maxY 18.2 whole maxY 18.2 | Clip max 0
+GPS n=777 status set [3] sats 13-15 HDop 0.72-0.83 | air med HAcc 0.58 VAcc 0.87 SAcc 0.19 | longest interval 0.62s, gaps>0.3s 1
+MAG0 air min/med/max 404/421/439 mG, health min 1
+XKF4 PI values {1: 11599} cores [0, 1, 2]
+   XKF4 C0 air peak SV 0.26 SP 0.04 SH 0.06 SM 0.34 | FS set [0] TS set [48]
+   XKF4 C1 air peak SV 0.28 SP 0.04 SH 0.06 SM 0.35 | FS set [0] TS set [48]
+   XKF4 C2 air peak SV 0.29 SP 0.04 SH 0.05 SM 0.37 | FS set [0] TS set [48]
+   XKF3 C0 air P95 vel 0.219 posH 0.126 posD 0.39
+   XKF3 C1 air P95 vel 0.230 posH 0.123 posD 0.40
+   XKF3 C2 air P95 vel 0.194 posH 0.130 posD 0.38
+   XKF1 lanes [0, 1, 2] common n=3088 P95 spread R/P/Y 1.39/0.94/2.89 deg, horiz P95 0.061 m
+PSC paired n=113 span 381.0-410.4 err med/P95/max 5.09/13.37/15.09 cm ; PSCN gaps>0.5s 3; whole-log PSCN n=224 span 366.7-434.4
+   all PSC samples n=224 med/P95/max 2.56/10.81/15.09 cm
+
+================ LOG 23 ================
+airborne (EV28->EV18): [(196.52, 229.92)] total 33.4 s
+csv motor windows: {'PosHold': (198.72, 225.12, 265)}
+BAT n=543 span 190.61-244.82 gaps>0.25s: 0 | init/final 2s med 23.62/23.34 V | min sample 21.61 V @ 196.61s (A=12.38) | 1s rolling-mean min 21.86 | peak A 12.38 @ 196.61 | peak W 267.6 | CurrTot delta 62.7 mAh | trapz 62.7 mAh | EnrgTot delta 1.38 Wh
+   airborne: mean A 6.70, mean W 147.4, min V 21.61, mAh airborne 61.9
+   PosHold win (199, 225): mean A 6.94 mean W 152.8 n=260
+   POWR Vcc 5.05-5.26 V; airborne 5.05-5.23
+CTUN n=260 ThO mean 0.1529 med 0.1533 std 0.0034 domf 0.38 Hz; frac power 2.5-4Hz 0.026; Alt err: DAlt-Alt rms 0.041 m
+PIDA n=10398 Act std 40.05 domf 81.97 Hz (2.5-4Hz frac 0.003) | P rms 3.230 std 3.227 domf 0.38 | Tar std 16.61
+   PIDR D rms 0.0035  P rms 0.0030  flags&1 count 0/10398  (whole log flags&1 8131; airborne 124)
+   PIDP D rms 0.0018  P rms 0.0021  flags&1 count 0/10398  (whole log flags&1 8131; airborne 124)
+   PIDY D rms 0.0000  P rms 0.0081  flags&1 count 0/10398  (whole log flags&1 8131; airborne 124)
+   PIDA D rms 0.0000  P rms 3.2304  flags&1 count 0/10398  (whole log flags&1 8532; airborne 316)
+ATT n=260 angle err RMS R/P/Y 0.305/0.183/0.426 deg
+RATE n=10398 rate err RMS R/P/Y 2.32/1.32/2.06 deg/s
+FCNS I=0 n=260 med CF 77.2 HF 154.3 (cols ['TimeUS', 'I', 'CF', 'HF'])
+FTNS I=0 med NF 78.5 | 
+VIBE IMU0 PosHold med X/Y/Z 3.6/12.8/4.9 maxY 17.5 | airborne maxY 19.9 whole maxY 19.9 | Clip max 0
+VIBE IMU1 PosHold med X/Y/Z 3.6/13.0/5.4 maxY 17.8 | airborne maxY 20.4 whole maxY 20.4 | Clip max 0
+VIBE IMU2 PosHold med X/Y/Z 1.4/3.2/2.3 maxY 7.1 | airborne maxY 9.7 whole maxY 9.7 | Clip max 0
+GPS n=272 status set [3] sats 14-16 HDop 0.64-0.74 | air med HAcc 0.50 VAcc 0.83 SAcc 0.20 | longest interval 0.22s, gaps>0.3s 0
+MAG0 air min/med/max 411/421/433 mG, health min 1
+XKF4 PI values {1: 4080} cores [0, 1, 2]
+   XKF4 C0 air peak SV 0.12 SP 0.01 SH 0.04 SM 0.36 | FS set [0] TS set [48]
+   XKF4 C1 air peak SV 0.12 SP 0.01 SH 0.04 SM 0.35 | FS set [0] TS set [48]
+   XKF4 C2 air peak SV 0.12 SP 0.01 SH 0.04 SM 0.38 | FS set [0] TS set [48]
+   XKF3 C0 air P95 vel 0.099 posH 0.041 posD 0.30
+   XKF3 C1 air P95 vel 0.094 posH 0.040 posD 0.34
+   XKF3 C2 air P95 vel 0.102 posH 0.041 posD 0.29
+   XKF1 lanes [0, 1, 2] common n=835 P95 spread R/P/Y 1.00/0.81/2.36 deg, horiz P95 0.027 m
+PSC paired n=229 span 199.0-224.9 err med/P95/max 2.45/5.60/6.65 cm ; PSCN gaps>0.5s 2; whole-log PSCN n=327 span 190.5-230.8
+   all PSC samples n=327 med/P95/max 2.16/5.32/6.65 cm
+
+================ LOG 24 ================
+airborne (EV28->EV18): [(430.04, 455.66), (469.13, 574.96)] total 131.5 s
+csv motor windows: {'Stabilize': (434.06, 452.16, 182), 'PosHold': (471.36, 572.46, 1012)}
+BAT n=1633 span 426.66-589.86 gaps>0.25s: 0 | init/final 2s med 24.97/24.34 V | min sample 22.84 V @ 570.06s (A=9.09) | 1s rolling-mean min 22.89 | peak A 13.93 @ 469.26 | peak W 321.1 | CurrTot delta 319.3 mAh | trapz 319.3 mAh | EnrgTot delta 7.42 Wh
+   airborne: mean A 8.72, mean W 202.5, min V 22.84, mAh airborne 318.6
+   PosHold win (471, 573): mean A 8.91 mean W 206.1 n=1020
+   POWR Vcc 5.02-5.26 V; airborne 5.02-5.23
+CTUN n=1020 ThO mean 0.1850 med 0.1855 std 0.0051 domf 0.14 Hz; frac power 2.5-4Hz 0.011; Alt err: DAlt-Alt rms 0.038 m
+PIDA n=40800 Act std 29.41 domf 89.05 Hz (2.5-4Hz frac 0.002) | P rms 2.262 std 2.255 domf 0.24 | Tar std 11.42
+   PIDR D rms 0.0148  P rms 0.0041  flags&1 count 0/40800  (whole log flags&1 12875; airborne 344)
+   PIDP D rms 0.0045  P rms 0.0021  flags&1 count 0/40800  (whole log flags&1 12875; airborne 344)
+   PIDY D rms 0.0000  P rms 0.0078  flags&1 count 0/40800  (whole log flags&1 12875; airborne 344)
+   PIDA D rms 0.0000  P rms 2.2623  flags&1 count 0/40800  (whole log flags&1 10038; airborne 153)
+ATT n=1020 angle err RMS R/P/Y 0.209/0.165/0.383 deg
+RATE n=40800 rate err RMS R/P/Y 1.72/1.22/2.10 deg/s
+FCNS I=0 n=1020 med CF 84.9 HF 169.8 (cols ['TimeUS', 'I', 'CF', 'HF'])
+FTNS I=0 med NF 86.3 | 
+VIBE IMU0 PosHold med X/Y/Z 4.9/16.0/4.7 maxY 19.6 | airborne maxY 20.3 whole maxY 20.3 | Clip max 0
+VIBE IMU1 PosHold med X/Y/Z 4.9/16.3/5.0 maxY 20.0 | airborne maxY 20.8 whole maxY 20.8 | Clip max 0
+VIBE IMU2 PosHold med X/Y/Z 1.8/5.5/3.4 maxY 8.7 | airborne maxY 9.1 whole maxY 9.1 | Clip max 0
+GPS n=817 status set [3] sats 17-18 HDop 0.64-0.66 | air med HAcc 0.51 VAcc 0.81 SAcc 0.17 | longest interval 0.22s, gaps>0.3s 0
+MAG0 air min/med/max 409/424/442 mG, health min 1
+XKF4 PI values {1: 12255} cores [0, 1, 2]
+   XKF4 C0 air peak SV 0.12 SP 0.02 SH 0.09 SM 0.04 | FS set [0] TS set [48]
+   XKF4 C1 air peak SV 0.14 SP 0.02 SH 0.09 SM 0.05 | FS set [0] TS set [48]
+   XKF4 C2 air peak SV 0.12 SP 0.02 SH 0.09 SM 0.04 | FS set [0] TS set [48]
+   XKF3 C0 air P95 vel 0.100 posH 0.050 posD 0.32
+   XKF3 C1 air P95 vel 0.095 posH 0.050 posD 0.33
+   XKF3 C2 air P95 vel 0.094 posH 0.050 posD 0.31
+   XKF1 lanes [0, 1, 2] common n=3287 P95 spread R/P/Y 1.07/0.70/0.83 deg, horiz P95 0.041 m
+PSC paired n=869 span 471.1-573.0 err med/P95/max 2.18/5.13/7.37 cm ; PSCN gaps>0.5s 3; whole-log PSCN n=1004 span 458.3-576.2
+   all PSC samples n=1004 med/P95/max 2.04/4.89/7.37 cm
+
+================ MOTOR BALANCE ================
+L19 Stabilize(csv n=657) [182.99,249.93] n=657 F/R 49.27/50.73 L/R 49.43/50.57 CCW/CW 45.64/54.36 | per motor [22.74 22.9  26.53 27.83] | lo hits 3 hi 0 max 1568 min 1150 | mean pwm [1349. 1350. 1375. 1383.]
+L20 Stabilize(csv n=722) [458.01,530.96] n=722 F/R 48.66/51.34 L/R 50.82/49.18 CCW/CW 47.29/52.71 | per motor [22.57 24.72 26.1  26.61] | lo hits 0 hi 0 max 1483 min 1190 | mean pwm [1348. 1362. 1371. 1375.]
+L20 PosHold(csv n=401) [547.02,587.96] n=401 F/R 49.28/50.72 L/R 50.34/49.66 CCW/CW 45.42/54.58 | per motor [22.18 23.24 27.1  27.48] | lo hits 1 hi 0 max 1461 min 1150 | mean pwm [1353. 1360. 1387. 1389.]
+L21 PosHold(csv n=341) [243.49,278.63] n=341 F/R 49.57/50.43 L/R 50.37/49.63 CCW/CW 46.95/53.05 | per motor [23.07 23.87 26.5  26.56] | lo hits 0 hi 0 max 1452 min 1272 | mean pwm [1372. 1378. 1396. 1397.]
+L23 PosHold(csv n=265) [198.70,225.14] n=265 F/R 47.68/52.32 L/R 51.15/48.85 CCW/CW 47.95/52.05 | per motor [22.24 25.71 25.44 26.61] | lo hits 0 hi 0 max 1423 min 1345 | mean pwm [1371. 1396. 1394. 1402.]
+L24 Stabilize(csv n=182) [434.04,452.18] n=182 F/R 50.48/49.52 L/R 51.48/48.52 CCW/CW 47.35/52.65 | per motor [23.17 24.18 27.3  25.34] | lo hits 0 hi 0 max 1490 min 1355 | mean pwm [1402. 1410. 1433. 1419.]
+L24 PosHold(csv n=1012) [471.34,572.48] n=1012 F/R 50.76/49.24 L/R 49.99/50.01 CCW/CW 47.98/52.02 | per motor [24.37 23.61 26.38 25.63] | lo hits 0 hi 0 max 1479 min 1371 | mean pwm [1422. 1416. 1438. 1432.]
+L22 PosHold(not in manual) [377.00,429.00] n=516 F/R 48.76/51.24 L/R 51.12/48.88 CCW/CW 45.42/54.58 | per motor [21.53 23.89 27.23 27.35] | lo hits 0 hi 0 max 1516 min 1217 | mean pwm [1351. 1368. 1392. 1393.]
+
+########## extra_checks.py (exit 0) ##########
+L18 csv rows 1577 | V matches raw: True A matches raw: True | min V 22.21 | centred 1 s mean min 22.85 | peak A 14.73 peak W 329.3 | CurrTot delta 231.2 mAh | whole-log max PWM 1488
+L19 csv rows 937 | V matches raw: True A matches raw: True | min V 21.21 | centred 1 s mean min 22.58 | peak A 20.52 peak W 435.3 | CurrTot delta 152.2 mAh | whole-log max PWM 1568
+L20 csv rows 1521 | V matches raw: True A matches raw: True | min V 22.64 | centred 1 s mean min 23.14 | peak A 12.89 peak W 291.8 | CurrTot delta 232.8 mAh | whole-log max PWM 1483
+L21 csv rows 1421 | V matches raw: True A matches raw: True | min V 20.25 | centred 1 s mean min 22.01 | peak A 21.91 peak W 443.6 | CurrTot delta 188.6 mAh | whole-log max PWM 1575
+L22 csv rows 1549 | V matches raw: True A matches raw: True | min V 20.96 | centred 1 s mean min 21.79 | peak A 17.26 peak W 361.8 | CurrTot delta 227.5 mAh | whole-log max PWM 1610
+L23 csv rows 543 | V matches raw: True A matches raw: True | min V 21.61 | centred 1 s mean min 21.86 | peak A 12.38 peak W 267.6 | CurrTot delta 62.7 mAh | whole-log max PWM 1458
+L24 csv rows 1633 | V matches raw: True A matches raw: True | min V 22.84 | centred 1 s mean min 22.89 | peak A 13.93 peak W 321.1 | CurrTot delta 319.3 mAh | whole-log max PWM 1509
+L20 core 0 PosHold-window peak SV 0.11 SP 0.04 SH 0.08 SM 0.11
+L20 core 1 PosHold-window peak SV 0.11 SP 0.04 SH 0.08 SM 0.10
+L20 core 2 PosHold-window peak SV 0.12 SP 0.04 SH 0.07 SM 0.11
+L22 core 0 PosHold-window peak SV 0.11 SP 0.03 SH 0.05 SM 0.05
+L22 core 1 PosHold-window peak SV 0.11 SP 0.03 SH 0.05 SM 0.05
+L22 core 2 PosHold-window peak SV 0.09 SP 0.04 SH 0.05 SM 0.05
+L23 core 0 PosHold-window peak SV 0.05 SP 0.01 SH 0.04 SM 0.36
+L23 core 1 PosHold-window peak SV 0.06 SP 0.01 SH 0.04 SM 0.35
+L23 core 2 PosHold-window peak SV 0.05 SP 0.01 SH 0.04 SM 0.38
+L24 core 0 PosHold-window peak SV 0.09 SP 0.01 SH 0.04 SM 0.04
+L24 core 1 PosHold-window peak SV 0.08 SP 0.01 SH 0.04 SM 0.04
+L24 core 2 PosHold-window peak SV 0.08 SP 0.02 SH 0.04 SM 0.04
+
+########## gyro_notch_fft.py (exit 0) ##########
+
+=== LOG 19 window 183-250 s  params {'INS_HNTCH_OPTS': 0.0, 'INS_HNTCH_HMNCS': 3.0, 'INS_HNTCH_FREQ': 40.0, 'INS_GYRO_FILTER': 20.0}
+  IMU0: X: peak 78 Hz pre 65.31 -> post 4.261 dps rms, att 23.7 dB (2f 35.0 dB, 3f 34.2 dB) nseg 117/117 | Y: peak 71 Hz pre 27.99 -> post 2.087 dps rms, att 22.5 dB (2f 33.6 dB, 3f 32.6 dB) nseg 117/117 | Z: peak 77 Hz pre 6.07 -> post 0.405 dps rms, att 23.5 dB (2f 35.3 dB, 3f 41.1 dB) nseg 117/117
+  IMU1: X: peak 78 Hz pre 61.29 -> post 3.216 dps rms, att 25.6 dB (2f 35.6 dB, 3f 38.3 dB) nseg 117/117 | Y: peak 71 Hz pre 26.36 -> post 1.513 dps rms, att 24.8 dB (2f 34.4 dB, 3f 35.4 dB) nseg 117/117 | Z: peak 77 Hz pre 5.34 -> post 0.284 dps rms, att 25.5 dB (2f 35.5 dB, 3f 42.5 dB) nseg 117/117
+  IMU2: X: peak 77 Hz pre 16.79 -> post 1.103 dps rms, att 23.7 dB (2f 35.2 dB, 3f 42.8 dB) nseg 117/117 | Y: peak 77 Hz pre 5.79 -> post 0.391 dps rms, att 23.4 dB (2f 35.7 dB, 3f 42.8 dB) nseg 117/117 | Z: peak 78 Hz pre 1.86 -> post 0.121 dps rms, att 23.7 dB (2f 39.5 dB, 3f 44.1 dB) nseg 117/117
+
+=== LOG 20 window 547-588 s  params {'INS_HNTCH_OPTS': 0.0, 'INS_HNTCH_HMNCS': 3.0, 'INS_HNTCH_FREQ': 40.0, 'INS_GYRO_FILTER': 20.0}
+  IMU0: X: peak 80 Hz pre 64.65 -> post 4.039 dps rms, att 24.1 dB (2f 35.4 dB, 3f 32.4 dB) nseg 69/69 | Y: peak 72 Hz pre 25.42 -> post 1.801 dps rms, att 23.0 dB (2f 34.0 dB, 3f 30.9 dB) nseg 69/69 | Z: peak 77 Hz pre 5.25 -> post 0.341 dps rms, att 23.7 dB (2f 35.3 dB, 3f 41.3 dB) nseg 69/69
+  IMU1: X: peak 80 Hz pre 60.56 -> post 3.036 dps rms, att 26.0 dB (2f 35.9 dB, 3f 37.5 dB) nseg 69/69 | Y: peak 72 Hz pre 23.93 -> post 1.282 dps rms, att 25.4 dB (2f 34.7 dB, 3f 34.8 dB) nseg 69/69 | Z: peak 77 Hz pre 4.68 -> post 0.240 dps rms, att 25.8 dB (2f 35.6 dB, 3f 43.1 dB) nseg 69/69
+  IMU2: X: peak 80 Hz pre 14.79 -> post 0.936 dps rms, att 24.0 dB (2f 35.6 dB, 3f 42.8 dB) nseg 69/69 | Y: peak 72 Hz pre 4.95 -> post 0.342 dps rms, att 23.2 dB (2f 35.5 dB, 3f 42.0 dB) nseg 69/69 | Z: peak 79 Hz pre 1.50 -> post 0.095 dps rms, att 24.0 dB (2f 37.8 dB, 3f 43.6 dB) nseg 69/69
+
+=== LOG 21 window 243.5-278.6 s  params {'INS_HNTCH_OPTS': 1.0, 'INS_HNTCH_HMNCS': 3.0, 'INS_HNTCH_FREQ': 80.0, 'INS_GYRO_FILTER': 20.0}
+  IMU0: X: peak 77 Hz pre 76.99 -> post 5.005 dps rms, att 23.7 dB (2f 35.6 dB, 3f 37.1 dB) nseg 55/55 | Y: peak 80 Hz pre 36.66 -> post 2.283 dps rms, att 24.1 dB (2f 35.0 dB, 3f 31.5 dB) nseg 55/55 | Z: peak 79 Hz pre 8.74 -> post 0.562 dps rms, att 23.8 dB (2f 35.9 dB, 3f 41.0 dB) nseg 55/55
+  IMU1: X: peak 77 Hz pre 72.42 -> post 0.947 dps rms, att 37.7 dB (2f 48.8 dB, 3f 44.2 dB) nseg 55/55 | Y: peak 80 Hz pre 34.19 -> post 0.306 dps rms, att 41.0 dB (2f 49.8 dB, 3f 43.9 dB) nseg 55/55 | Z: peak 79 Hz pre 7.70 -> post 0.092 dps rms, att 38.5 dB (2f 49.8 dB, 3f 44.5 dB) nseg 55/55
+  IMU2: X: peak 79 Hz pre 22.18 -> post 1.427 dps rms, att 23.8 dB (2f 35.8 dB, 3f 42.1 dB) nseg 55/55 | Y: peak 79 Hz pre 7.46 -> post 0.472 dps rms, att 24.0 dB (2f 36.0 dB, 3f 42.9 dB) nseg 55/55 | Z: peak 77 Hz pre 1.82 -> post 0.119 dps rms, att 23.7 dB (2f 36.5 dB, 3f 43.7 dB) nseg 55/55
+
+=== LOG 22 window 377-429 s  params {'INS_HNTCH_OPTS': 9.0, 'INS_HNTCH_HMNCS': 7.0, 'INS_HNTCH_FREQ': 80.0, 'INS_GYRO_FILTER': 30.0}
+  IMU0: X: peak 73 Hz pre 94.77 -> post 5.727 dps rms, att 24.4 dB (2f 36.3 dB, 3f 39.2 dB) nseg 88/88 | Y: peak 73 Hz pre 35.32 -> post 1.629 dps rms, att 26.7 dB (2f 35.8 dB, 3f 36.2 dB) nseg 88/88 | Z: peak 73 Hz pre 11.78 -> post 0.708 dps rms, att 24.4 dB (2f 35.6 dB, 3f 42.2 dB) nseg 88/88
+  IMU1: X: peak 73 Hz pre 89.38 -> post 5.461 dps rms, att 24.3 dB (2f 36.1 dB, 3f 40.4 dB) nseg 88/88 | Y: peak 73 Hz pre 33.05 -> post 1.543 dps rms, att 26.6 dB (2f 35.8 dB, 3f 37.4 dB) nseg 88/88 | Z: peak 73 Hz pre 10.34 -> post 0.622 dps rms, att 24.4 dB (2f 35.8 dB, 3f 43.2 dB) nseg 88/88
+  IMU2: X: peak 73 Hz pre 30.17 -> post 1.644 dps rms, att 25.3 dB (2f 36.0 dB, 3f 43.0 dB) nseg 88/88 | Y: peak 73 Hz pre 7.82 -> post 0.397 dps rms, att 25.9 dB (2f 36.8 dB, 3f 48.1 dB) nseg 88/88 | Z: peak 73 Hz pre 3.17 -> post 0.187 dps rms, att 24.6 dB (2f 36.4 dB, 3f 48.8 dB) nseg 88/88
+
+########## vibration_peak_vs_notch.py (exit 0) ##########
+L20: CF med 40.0 (p5-p95 40.0-40.0) | PIDA.Act peak 72.0 Hz (centroid 60-110: 78.1) | PIDR.Act peak 80.0 Hz (centroid 60-110: 79.5) | PIDP.Act peak 72.0 Hz (centroid 60-110: 75.4) | raw gyro IMU1 X peak 80.0 Hz, 3f band peak 235.5 Hz
+L21: CF med 81.2 (p5-p95 79.8-82.3) | PIDA.Act peak 79.0 Hz (centroid 60-110: 78.6) | PIDR.Act peak 76.5 Hz (centroid 60-110: 75.5) | PIDP.Act peak 74.5 Hz (centroid 60-110: 74.0) | raw gyro IMU1 X peak 77.0 Hz, 3f band peak 232.5 Hz
+L22: CF med 79.5 (p5-p95 74.5-84.0) | PIDA.Act peak 73.5 Hz (centroid 60-110: 74.7) | PIDR.Act peak 73.5 Hz (centroid 60-110: 72.1) | PIDP.Act peak 73.5 Hz (centroid 60-110: 69.7) | raw gyro IMU1 X peak 73.5 Hz, 3f band peak 220.5 Hz
+L23: CF med 77.2 (p5-p95 75.5-78.4) | PIDA.Act peak 79.5 Hz (centroid 60-110: 80.0) | PIDR.Act peak 82.5 Hz (centroid 60-110: 78.6) | PIDP.Act peak 82.5 Hz (centroid 60-110: 80.6)
+L24: CF med 84.9 (p5-p95 82.9-86.3) | PIDA.Act peak 89.0 Hz (centroid 60-110: 85.3) | PIDR.Act peak 76.5 Hz (centroid 60-110: 75.7) | PIDP.Act peak 76.5 Hz (centroid 60-110: 74.8)
