@@ -17,7 +17,7 @@ build of that design.
 - **12-inch tri-blade props** — Clear at 2/3 with ~80 mm gap on a 544 mm diagonal
 - **3D-printable enclosure** — Bambu X1C (256 mm cube, PETG-CF, 6 walls); scaled enclosure is 220.1 × 212.8 × 60.7 mm
 - **CNC-ready plates** — G-code for the Genmitsu 4040 Pro Max (400 × 400 × 78 mm travel); 2 mm G10 is the 4040 job
-- **ArduPilot / QGroundControl** — Parameter file included for flight controller setup
+- **ArduPilot / QGroundControl** — [Parameter history and flight-log comparisons](src/params/README.md). These aircraft-specific exports are for reference, not direct installation.
 
 ## Documentation
 
@@ -38,7 +38,7 @@ arrow-air-quiver-subscale/
 │   ├── manufacturing/       # CNC G-code for the Genmitsu 4040 Pro Max
 │   ├── mechanical/          # STEP CAD: plates, enclosures, battery walls
 │   ├── fusion360/           # Fusion 360 scaling scripts + source STEPs
-│   └── params/              # QGroundControl parameter file
+│   └── params/              # QGroundControl exports, history and archive
 ```
 
 ### CAD
