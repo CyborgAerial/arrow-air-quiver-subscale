@@ -1,0 +1,27 @@
+item,category,part,specification,qty,make_or_buy,reference,basis,open_points
+1111,Airframe,Upper plate,"200 x 200 mm, 2 mm G10, CNC routed",1,Make,src/mechanical/plates/1111_upper_plate_667.step; src/manufacturing/1111_*.nc,Design file,
+1112,Airframe,Middle plate,"200 x 200 mm, 2 mm G10, CNC routed",1,Make,src/mechanical/plates/1112_middle_plate_667.step; src/manufacturing/1112_*.nc,Design file,
+1113,Airframe,Lower plate,"200 x 200 mm; scale rules call for 4 mm aluminium, CNC program in this repository is 2 mm G10",1,Make,src/mechanical/plates/1113_lower_plate_667.step; src/manufacturing/1113_*.nc,Design file,Confirm installed material and thickness
+1211,Airframe,Beam (CW long),Printed; scaled to 0.667,TBC,Make,src/printing/1211-CW_Long_667.3mf,Design file,Confirm quantity and whether a CCW or short variant is also used
+1221,Airframe,Battery wall,Scaled to 0.667,TBC,Make,src/mechanical/battery-walls/1221_battery_wall_667.step,Design file,"Confirm quantity, material and process"
+2411,Airframe,Main enclosure,"220.1 x 212.8 x 60.7 mm, PETG-CF, 6 walls, Bambu X1C",1,Make,src/mechanical/enclosures/2411_main_enclosure_667.step; src/printing/2411_main_enclosure_667.3mf,Design file,
+2412,Airframe,Enclosure top cap,PETG-CF print,1,Make,src/mechanical/enclosures/2412_enclosure_top_cap_667.step; src/printing/2412_enclosure_top_cap_667.3mf,Design file,
+ARM,Airframe,Arm tube,"Carbon tube, 20 mm OD x 240 mm",4,Buy,src/fusion360/README.md,Scale rules,Confirm wall thickness and supplier
+1411,Airframe,Folding arm clamp,"20 mm, purchased part, not scaled",TBC,Buy,src/fusion360/README.md,Scale rules,Confirm part number and quantity
+MM,Airframe,Motor mount,"Tarot TL68B53 for 20 mm tube (18.5 g each), or printed 20 mm mounts",4,Buy or make,src/mechanical/TL68B53.md; src/printing/printables-250109/,Candidate - fit not verified in this repository,Confirm which mount is installed
+1330,Landing gear,Landing gear mount,Variants for 17 mm and 20 mm tube,TBC,Make,src/mechanical/landing-gear/1330_*.step; src/printing/1330_landing_gear_mount_full.stl,Design file,Confirm installed variant and quantity
+1340,Landing gear,Tube joint,Variants for 17.5 mm and 20 mm tube,TBC,Make,src/mechanical/landing-gear/1340_*.step; src/printing/1340_tube_joint_175mm.stl,Design file,"Confirm installed variant, quantity and leg tube size"
+HW1,Hardware,Enclosure hinge,"GN 237-30-30, full-size part",TBC,Buy,src/fusion360/README.md,Scale rules,Confirm quantity and whether fitted
+HW2,Hardware,Latch and quick-release plates,"Full-size purchased parts, not scaled",TBC,Buy,src/fusion360/README.md,Scale rules,Confirm part numbers and quantity
+HW3,Hardware,Fasteners,M3,TBC,Buy,src/fusion360/README.md,Scale rules,"Lengths, head types and counts not documented"
+MOT,Propulsion,Motor,"BrotherHobby Avenger 3515 V5, 680 KV",4,Buy,src/mechanical/TL68B53.md,Reported by builder; Quad X confirmed in flight logs,
+PROP,Propulsion,Propeller,"12 x 5 x 3 tri-blade, 2 CW + 2 CCW",4,Buy,src/flight-test/rev-1.4/,Reported by builder,Confirm brand and material
+ESC,Propulsion,ESC,"ReadytoSky 30 A, standard PWM input",4,Buy,docs/configuration-history.md,Brand reported by builder; PWM output confirmed in flight logs,"Exact model, rated input voltage and continuous current not documented"
+FC,Avionics,Flight controller,"CubePilot CubeOrange, ArduCopter 4.6.3 (92b0cd78)",1,Buy,docs/configuration-history.md,Confirmed in flight logs,Carrier board not documented
+GPS,Avionics,GNSS receiver and compass,"DroneCAN, node 125; two compasses detected, one used for navigation",1,Buy,docs/configuration-history.md,Confirmed in flight logs,Model not documented
+RC,Avionics,RC receiver,SBUS output,1,Buy,docs/configuration-history.md,Protocol confirmed in flight logs,Receiver and transmitter model not documented
+PM,Avionics,Power module,Analog voltage and current sensing on CubeOrange pins 14 / 15,1,Buy,docs/configuration-history.md,Confirmed in flight logs,Model and current rating not documented; current reading is uncalibrated
+TEL,Avionics,Telemetry radio,MAVLink 2 on TELEM1 / TELEM2,TBC,Buy,docs/configuration-history.md,Serial ports configured in flight logs,"Whether a radio is fitted, and which, is not documented"
+BAT1,Power,"Battery, baseline flights","Zeee 6S 9,000 mAh LiPo (Logs 18-23)",1,Buy,src/flight-test/rev-1.4/,Reported by builder,Connector and C rating not documented
+BAT2,Power,"Battery, loaded flight","Tattu 10,000 mAh LiPo (Log 24); logged voltage consistent with 6S",1,Buy,src/flight-test/rev-1.4/,Reported by builder,"Confirm cell count, connector and C rating"
+PAY,Payload,Test weight,1.0 lb dead weight (Log 24),1,—,src/flight-test/rev-1.4/,Reported by builder,Operational payload not yet defined

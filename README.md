@@ -4,10 +4,34 @@
 
 This repository holds the build files for a 2/3-scale (0.667) version of the
 [Arrow Air Quiver](https://github.com/Arrow-air/project-quiver): 3D-print files,
-CNC G-code, STEP CAD, Fusion 360 scaling scripts, and QGroundControl parameters.
+CNC G-code, STEP CAD, Fusion 360 scaling scripts, QGroundControl parameters, a
+bill of materials and flight-test results from the flying prototype.
 The full-size design is developed by [Arrow Air](https://arrowair.com) and
 released under the CERN Open Hardware Licence; this subscale is a derivative
 build of that design.
+
+## Status
+
+**Flying prototype under test — not a released design.** The aircraft has flown
+eight logged flights (12–20 December 2026), the last at a reported 8.00 lb
+all-up weight.
+
+| | As flown |
+|---|---|
+| Flight controller | CubePilot CubeOrange, ArduCopter 4.6.3, Quad X |
+| Propulsion | BrotherHobby Avenger 3515 V5 680 KV, 12 × 5 × 3 props, ReadytoSky 30 A ESCs |
+| Navigation | DroneCAN GNSS/compass, three-IMU EKF3 |
+| Batteries | Zeee 6S 9,000 mAh (6.78 lb all-up) · Tattu 10,000 mAh + 1 lb test weight (8.00 lb) |
+| Position hold | 2.2 cm median estimator-relative error at 8.00 lb (Log 24) |
+
+Known limits, from the [Revision 1.4 flight-test manual](src/flight-test/rev-1.4/):
+
+- Current sensing is uncalibrated, so endurance and maximum payload are **not established**.
+- The harmonic notch as last flown has not been measured with raw gyro data.
+- ESC model and ratings, physical centre of gravity and several installed parts are
+  undocumented — see the open points in the [bill of materials](bom/README.md).
+- The scale rules call for a 4 mm aluminium lower plate (1113), but the CNC program here
+  is for 2 mm G10; the installed material is not yet recorded.
 
 ## Key Features
 
@@ -26,6 +50,9 @@ build of that design.
 | [Fusion 360 handoff](src/fusion360/README.md) | Scale rules, shop notes, and the step-by-step Fusion 360 workflow |
 | [Tarot TL68B53 motor mount](src/mechanical/TL68B53.md) | 20 mm arm mount candidate, sourcing and fit checks for the BrotherHobby 3515 |
 | [Printable 20 mm motor and frame mounts](src/printing/printables-250109/) | Anton’s STL files and model PDF for fit evaluation (CC BY 4.0) |
+| [Bill of materials](bom/README.md) | Parts as built, with the evidence behind each line and the open points |
+| [Configuration history](docs/configuration-history.md) | Every flight-controller change across flight logs 17–24, read from the logs |
+| [Parameter exports](src/params/README.md) | QGroundControl exports and where they differ from the flight logs |
 | [Flight-test manual, Revision 1.4](src/flight-test/rev-1.4/) | Engineering review of flight logs 18–24 with evidence CSVs and the independent raw-log audit scripts |
 | [Full-size Quiver docs](https://arrowair.com/docs/quiver) | Platform overview, capabilities, and roadmap for the original design |
 | [Original repository](https://github.com/Arrow-air/project-quiver) | Full-size CAD, PCB, and manufacturing sources |
@@ -34,6 +61,8 @@ build of that design.
 
 ```
 arrow-air-quiver-subscale/
+├── bom/                     # Bill of materials (CSV + notes)
+├── docs/                    # Configuration history
 ├── src/
 │   ├── printing/            # 3D print files (STL/3MF) for the Bambu X1C
 │   ├── manufacturing/       # CNC G-code for the Genmitsu 4040 Pro Max
@@ -57,7 +86,9 @@ thickness and every hole.
 
 **Want to build one?** Start with the
 [Fusion 360 handoff](src/fusion360/README.md) for the scale rules and shop
-notes, then the print and CNC files in `src/`.
+notes, then the print and CNC files in `src/` and the
+[bill of materials](bom/README.md). Treat the parameter files and flight
+results as a record of one aircraft, not as settings to copy.
 
 **Want the full-size design?** See the
 [original Project Quiver repository](https://github.com/Arrow-air/project-quiver).

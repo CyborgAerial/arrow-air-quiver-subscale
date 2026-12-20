@@ -12,3 +12,9 @@ src/export/
 output/
 *.f3d.bak
 *.f3d.lock
+
+# Flight logs and decoded caches (contain coordinates and hardware IDs)
+*.bin
+*.BIN
+*.tlog
+*.pkl
