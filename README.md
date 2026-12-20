@@ -30,12 +30,10 @@ Known limits, from the [Revision 1.4 flight-test manual](src/flight-test/rev-1.4
 - The harmonic notch as last flown has not been measured with raw gyro data.
 - ESC model and ratings, physical centre of gravity and several installed parts are
   undocumented — see the open points in the [bill of materials](bom/README.md).
-- The scale rules call for a 4 mm aluminium lower plate (1113), but the CNC program here
-  is for 2 mm G10; the installed material is not yet recorded.
 
 ## Key Features
 
-- **2/3-scale airframe** — Plates scaled 300 × 300 → 200 × 200 mm in X and Y only; thickness is **not** scaled (1111/1112 are 2 mm G10, 1113 stays 4 mm aluminum)
+- **2/3-scale airframe** — Plates scaled 300 × 300 → 200 × 200 mm in X and Y only; thickness is **not** scaled (all three plates — 1111, 1112 and 1113 — are 2 mm G10 as built; the original plan for a 4 mm aluminum 1113 was not used)
 - **20 mm arm tubes** — 20 mm OD × 240 mm with 20 mm folding clamps; scale set by the 20 mm tube / 30 mm arm tube ratio
 - **Full-size fasteners and COTS** — M3 fasteners, hinge (GN 237-30-30), latch, and quick-release pockets stay at full-size pitch; COTS parts (clamps, gear adapters, latches, QR plates) are not scaled
 - **12-inch tri-blade props** — Clear at 2/3 with ~80 mm gap on a 544 mm diagonal

@@ -4,7 +4,7 @@
 scale rules and flight logs establish about the aircraft as built, and marks everything else
 as an open point. No quantities, part numbers or prices have been guessed.
 
-Machine-readable copy: [`subscale-bom.csv`](subscale-bom.csv) (26 lines, 21 with open points;
+Machine-readable copy: [`subscale-bom.csv`](subscale-bom.csv) (26 lines, 20 with open points;
 it also lists the repository file or document behind each line).
 
 How to read the **Basis** column:
@@ -21,7 +21,7 @@ How to read the **Basis** column:
 |---|---|---|---:|---|---|
 | 1111 | Upper plate | 200 x 200 mm, 2 mm G10, CNC routed | 1 | Design file | — |
 | 1112 | Middle plate | 200 x 200 mm, 2 mm G10, CNC routed | 1 | Design file | — |
-| 1113 | Lower plate | 200 x 200 mm; scale rules call for 4 mm aluminium, CNC program in this repository is 2 mm G10 | 1 | Design file | Confirm installed material and thickness |
+| 1113 | Lower plate | 200 x 200 mm, 2 mm G10, CNC routed (the 4 mm aluminium in the original scale rules was not used) | 1 | Design file; material confirmed by builder | — |
 | 1211 | Beam (CW long) | Printed; scaled to 0.667 | TBC | Design file | Confirm quantity and whether a CCW or short variant is also used |
 | 1221 | Battery wall | Scaled to 0.667 | TBC | Design file | Confirm quantity, material and process |
 | 2411 | Main enclosure | 220.1 x 212.8 x 60.7 mm, PETG-CF, 6 walls, Bambu X1C | 1 | Design file | — |

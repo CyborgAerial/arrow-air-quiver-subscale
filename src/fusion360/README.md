@@ -11,7 +11,7 @@ Clone (read-only, not in this pack): `C:\Users\bon3z\project-quiver`
 - Scale **2/3** (filename token `0.667`). Set by 20 mm tube / 30 mm arm tube.
 - Arms stay **20 mm OD × 240 mm**, with 20 mm folding clamps. Do not reopen 0.75.
 - Plates **300 × 300 → 200 × 200 mm** in X and Y only.
-- Thickness is **not** scaled. 1111 and 1112 are **2 mm G10** (the STEP is 1 mm; thicken them). 1113 stays **4 mm aluminum**.
+- Thickness is **not** scaled. 1111 and 1112 are **2 mm G10** (the STEP is 1 mm; thicken them). 1113 stays **4 mm aluminum**. *(As built, December 2026: 1113 was cut from **2 mm G10** like the other two plates — see the [bill of materials](../../bom/README.md). The 4 mm steps below record the original plan.)*
 - Fasteners stay **M3**. Do not scale hole diameters.
 - Hinge (GN 237-30-30), latch, and quick-release pockets stay at **full-size pitch**. Those parts have no 2/3 twin. A uniform Scale shrinks those holes. Do not use one.
 - Do not scale COTS: 20 mm clamps (1411 class), 20 mm gear adapters (1330), latches, QR plates, anything in the 3000-series equipment BOM.

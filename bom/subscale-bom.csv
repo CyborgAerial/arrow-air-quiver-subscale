@@ -1,7 +1,7 @@
 item,category,part,specification,qty,make_or_buy,reference,basis,open_points
 1111,Airframe,Upper plate,"200 x 200 mm, 2 mm G10, CNC routed",1,Make,src/mechanical/plates/1111_upper_plate_667.step; src/manufacturing/1111_*.nc,Design file,
 1112,Airframe,Middle plate,"200 x 200 mm, 2 mm G10, CNC routed",1,Make,src/mechanical/plates/1112_middle_plate_667.step; src/manufacturing/1112_*.nc,Design file,
-1113,Airframe,Lower plate,"200 x 200 mm; scale rules call for 4 mm aluminium, CNC program in this repository is 2 mm G10",1,Make,src/mechanical/plates/1113_lower_plate_667.step; src/manufacturing/1113_*.nc,Design file,Confirm installed material and thickness
+1113,Airframe,Lower plate,"200 x 200 mm, 2 mm G10, CNC routed (the 4 mm aluminium in the original scale rules was not used)",1,Make,src/mechanical/plates/1113_lower_plate_667.step; src/manufacturing/1113_*.nc,Design file; material confirmed by builder,
 1211,Airframe,Beam (CW long),Printed; scaled to 0.667,TBC,Make,src/printing/1211-CW_Long_667.3mf,Design file,Confirm quantity and whether a CCW or short variant is also used
 1221,Airframe,Battery wall,Scaled to 0.667,TBC,Make,src/mechanical/battery-walls/1221_battery_wall_667.step,Design file,"Confirm quantity, material and process"
 2411,Airframe,Main enclosure,"220.1 x 212.8 x 60.7 mm, PETG-CF, 6 walls, Bambu X1C",1,Make,src/mechanical/enclosures/2411_main_enclosure_667.step; src/printing/2411_main_enclosure_667.3mf,Design file,
