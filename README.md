@@ -25,6 +25,7 @@ build of that design.
 |----------|-------------|
 | [Fusion 360 handoff](src/fusion360/README.md) | Scale rules, shop notes, and the step-by-step Fusion 360 workflow |
 | [Tarot TL68B53 motor mount](src/mechanical/TL68B53.md) | 20 mm arm mount candidate, sourcing and fit checks for the BrotherHobby 3515 |
+| [Printable 20 mm motor and frame mounts](src/printing/printables-250109/) | Anton’s STL files and model PDF for fit evaluation (CC BY 4.0) |
 | [Full-size Quiver docs](https://arrowair.com/docs/quiver) | Platform overview, capabilities, and roadmap for the original design |
 | [Original repository](https://github.com/Arrow-air/project-quiver) | Full-size CAD, PCB, and manufacturing sources |
 
@@ -69,3 +70,5 @@ the [original repository](https://github.com/Arrow-air/project-quiver).
 ## License
 
 [CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S)](LICENSE)
+
+Exception: [Anton’s 20 mm mounts](src/printing/printables-250109/) are distributed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
